@@ -1,0 +1,301 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+  
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000000;
+  padding: 0px 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 150px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 80px;
+  padding: 3px;
+}
+
+.logo h1 {
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-left: -10px;
+}
+
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar ul li {
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul li a:not(.profile-link):not(.download-link) {
+  position: relative;
+  text-decoration: none;
+  color: white;
+}
+
+.navbar ul li a:not(.profile-link):not(.download-link)::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background: white;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar ul li a:not(.profile-link):not(.download-link):hover::after {
+  width: 100%;
+}
+
+
+.navbar ul li {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background: white;
+  min-width: 150px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  overflow: hidden;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #333 !important;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.dropdown-menu a:hover {
+  /* background: linear-gradient(to right, #1d4cd8, #4e29bb, #9a2072, #eb3e31); */
+  background:#5be7b6;
+  color: white !important;
+}
+
+
+.dropdown-menu i{
+  margin-right:10px;
+}
+
+
+.navbar ul li:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+
+.profile-btn{
+  border: none;
+  background: rgb(255, 255, 255);
+  padding: 10px 15px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.profile-btn,
+.download-btn {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-btn {
+  background: white;
+}
+
+.download-btn {
+  background: rgb(245, 245, 245);
+}
+
+/* Remove underline from links */
+.profile-link,
+.download-link {
+  text-decoration: none;
+  font-weight: bold;
+  font-family: sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Default colors */
+.profile-link {
+  color:#000000;
+}
+
+.download-link {
+  color:#050505;
+}
+
+/* Remove any underline or line on hover/focus */
+.profile-link:hover,
+.profile-link:focus,
+.profile-link:active,
+.download-link:hover,
+.download-link:focus,
+.download-link:active {
+  text-decoration: none;
+  outline: none;
+}
+
+/* Remove pseudo underline */
+.profile-link::after,
+.download-link::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Hover effect */
+.profile-btn:hover {
+  background: #5be7b6;
+}
+
+.download-btn:hover {
+  background: #5be7b6;
+}
+
+/* Text color on hover */
+.profile-btn:hover .profile-link {
+  color: white;
+}
+
+.download-btn:hover .download-link {
+  color: white;
+}
+
+/* Logout Button */
+.dropdown-menu button {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  background: white;
+  color: #333;
+  font-weight: 600;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dropdown-menu button:hover {
+  background: #ed402d;
+  color: white;
+}
+
+.dropdown-menu button svg {
+  margin-right: 8px;
+}
+
+
+.footer {
+  background: #111827;
+  color: white;
+  padding: 40px 20px 10px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-section a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #5be7b6; 
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.social-icons svg {
+  transition: 0.3s ease;
+}
+
+
+.facebook:hover{
+  color: #1877f2;
+}
+
+.instagram:hover{
+  color:#E4405F;
+}
+
+
+
+.twitter:hover{
+  color:#1DA1F2;
+}
+
+
+.linkedin:hover{
+
+  color:#0A66C2;
+}
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #444;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+
+
+
